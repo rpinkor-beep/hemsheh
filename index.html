@@ -36,7 +36,7 @@ h1,h2,h3,h4,h5,p,dl,dd,ul,ol{margin:0;padding:0}h1,h2,h3,h4{font-weight:700;line
 #main{flex:1;overflow:hidden auto;position:relative}#main:focus,#q:focus{outline:0;box-shadow:none}
 @media(max-width:800px){#bar .w{min-height:70px}#home img{height:50px}#nav{position:fixed;inset:auto 0 0;z-index:4;background:var(--card);box-shadow:0 -4px 20px #17324d1a;padding:6px;justify-content:space-around}
 #nav button{flex-direction:column;gap:2px;font-size:.8rem;min-height:54px;padding:4px 6px;flex:1;border-radius:14px}body.inq #nav{display:none}body.nav{padding-bottom:calc(66px + (var(--z) - 1)*20px)}}
-.em{display:inline-block;color:var(--teal);font-weight:600;text-decoration:underline;padding:8px 0;overflow-wrap:anywhere}/* פתיחה */
+.em{display:inline-block;color:var(--teal);font-weight:600;text-decoration:underline;padding:8px 0;overflow-wrap:anywhere}.na .say,.nv .vo{display:none!important}/* פתיחה */
 .qp h2,.pg>h2{text-wrap:balance}
 #start{min-height:100%;display:flex;align-items:center;padding:20px max(24px,calc((100vw - 1180px)/2)) 40px}
 .st{position:relative;width:min(500px,44vw)}
@@ -120,7 +120,7 @@ dialog{border:0;border-radius:24px;background:#fff;color:var(--ink);padding:24px
 <label class="sw" for="s-hc">ניגודיות גבוהה<input type="checkbox" role="switch" id="s-hc"></label>
 <label class="sw" for="s-sp">רווחים גדולים יותר<input type="checkbox" role="switch" id="s-sp"></label>
 <label class="sw" for="s-pl">בלי תמונות ובלי תנועה<input type="checkbox" role="switch" id="s-pl"></label>
-<p class="src" style="margin-block:14px">ההקראה עובדת במכשירים שיש בהם קול בעברית.</p><p style="margin-block:14px">משהו באתר לא נגיש לך? פונים אלינו:<br>מייל: <a class="em" dir="ltr" href="mailto:matya.yavnee@matya365.org.il">matya.yavnee@matya365.org.il</a><br>טלפון: <a class="em" dir="ltr" href="tel:089421994">08-9421994</a></p><button class="b p" id="cl">סגירה</button></dialog>
+<p style="margin-block:14px">משהו באתר לא נגיש לך? פונים אלינו:<br>מייל: <a class="em" dir="ltr" href="mailto:matya.yavnee@matya365.org.il">matya.yavnee@matya365.org.il</a><br>טלפון: <a class="em" dir="ltr" href="tel:089421994">08-9421994</a></p><button class="b p" id="cl">סגירה</button></dialog>
 <dialog id="snd" aria-labelledby="st"><h2 id="st">לשמור או לשלוח</h2><p class="src" id="sw"></p>
 <label class="sw" for="s-an">לצרף גם את התשובות שלי<input type="checkbox" role="switch" id="s-an" checked></label>
 <p class="src" style="margin-top:8px">יש בהן מידע אישי, למשל על המוגבלות. כדאי לשלוח רק למי שסומכים עליו.</p>
@@ -129,7 +129,7 @@ dialog{border:0;border-radius:24px;background:#fff;color:var(--ink);padding:24px
 <div class="g2"><button class="b" id="shr"><svg class="i" aria-hidden="true"><use href="#i-share-2"/></svg>שיתוף</button><button class="b" id="prt"><svg class="i" aria-hidden="true"><use href="#i-printer"/></svg>הדפסה או PDF</button><button class="b" data-copy><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg>העתקה</button></div>
 <p id="msg" role="status"></p><textarea id="box" aria-label="סיכום להעתקה" readonly hidden></textarea><button class="b" id="cs">סגירה</button></dialog>
 <div id="paper" aria-hidden="true"></div>
-<dialog id="hlp" aria-labelledby="ht"><h2 id="ht">קשה לענות?</h2><ul><li><svg class="i" aria-hidden="true"><use href="#i-volume-2"/></svg><span>לוחצים על "הקראה" ושומעים את השאלה ואת התשובות.</span></li><li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>אפשר לענות יחד עם הורה, מורה או חבר.</span></li><li><svg class="i" aria-hidden="true"><use href="#i-circle-help"/></svg><span>לא חייבים לדייק. בוחרים את מה שהכי קרוב ותמיד אפשר לשנות.</span></li></ul><p style="margin-block:14px">שאלות? פונים למתי"א יבנה:<br>מייל: <a class="em" dir="ltr" href="mailto:matya.yavnee@matya365.org.il">matya.yavnee@matya365.org.il</a><br>טלפון: <a class="em" dir="ltr" href="tel:089421994">08-9421994</a></p><a class="b" href="https://sites.google.com/educ.org.il/matyayavne" target="_blank" rel="noopener">לאתר מתי"א יבנה</a><button class="b p" id="hc2">חזרה לשאלון</button></dialog>
+<dialog id="hlp" aria-labelledby="ht"><h2 id="ht">קשה לענות?</h2><ul><li class="vo"><svg class="i" aria-hidden="true"><use href="#i-volume-2"/></svg><span>לוחצים על "הקראה" ושומעים את השאלה ואת התשובות.</span></li><li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>אפשר לענות יחד עם הורה, מורה או חבר.</span></li><li><svg class="i" aria-hidden="true"><use href="#i-circle-help"/></svg><span>לא חייבים לדייק. בוחרים את מה שהכי קרוב ותמיד אפשר לשנות.</span></li></ul><p style="margin-block:14px">שאלות? פונים למתי"א יבנה:<br>מייל: <a class="em" dir="ltr" href="mailto:matya.yavnee@matya365.org.il">matya.yavnee@matya365.org.il</a><br>טלפון: <a class="em" dir="ltr" href="tel:089421994">08-9421994</a></p><a class="b" href="https://sites.google.com/educ.org.il/matyayavne" target="_blank" rel="noopener">לאתר מתי"א יבנה</a><button class="b p" id="hc2">חזרה לשאלון</button></dialog>
 <script>
 {
 /* ===== נתונים: כאן מעדכנים תוכניות ומוגבלויות =====
@@ -254,7 +254,7 @@ function draw(fo){
  const st=steps(),inQ=tab==='quiz'&&at>=0&&!done;
  for(const [i,v] of Object.entries({start:tab==='quiz'&&at<0&&!done,quiz:inQ,res:tab==='quiz'&&done,list:tab==='list',fav:tab==='fav',info:tab==='info'}))$(i).hidden=!v;
  document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tab===tab));$('fn').textContent=fav.length?' '+fav.length:'';
- const R=document.documentElement;R.style.setProperty('--z',[1,1.18,1.36][z]);R.classList.toggle('hc',hc);document.body.className=(sp?'sp ':'')+(pl?'plain ':'')+(inQ?'inq':'nav');
+ const R=document.documentElement;R.classList.toggle('na',!CL.includes(cid()));R.classList.toggle('nv',!CL.length);R.style.setProperty('--z',[1,1.18,1.36][z]);R.classList.toggle('hc',hc);document.body.className=(sp?'sp ':'')+(pl?'plain ':'')+(inQ?'inq':'nav');
  document.querySelectorAll('[data-z]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.z===z));$('s-hc').checked=hc;$('s-sp').checked=sp;$('s-pl').checked=pl;
  if(fo)$('main').scrollTop=0;
  if(tab==='list'){list();return}if(tab==='fav'){favs();return}if(tab==='info')return;
@@ -289,8 +289,10 @@ $('f-a').innerHTML='<option value="">כל התחומים</option>'+Object.entrie
 $('gl').innerHTML=GL.map(g=>`<div><dt>${E(g[0])}</dt><dd>${E(g[1])}</dd></div>`).join('');
 function list(){const t=$('f-t').value.trim(),a=$('f-a').value,d=$('f-d').value,r=P.filter(p=>(!a||p.a===a)&&(!d||p.d.includes(d))&&(!t||(p.n+' '+p.o+' '+p.b).includes(t)));$('cnt').textContent=r.length?cnt(r.length):'לא מצאנו. אפשר לנסות מילה אחרת או לבחור "כל התחומים".';$('cards').innerHTML=r.map(p=>row(p)).join('')}
 for(const i of['f-t','f-a','f-d'])$(i).addEventListener('input',list);
-const hush=()=>{try{speechSynthesis.cancel()}catch{}};
-function speak(b){const no=()=>b.lastChild.textContent='אין קול בעברית במכשיר';try{if(speechSynthesis.speaking){hush();return}const v=speechSynthesis.getVoices().find(x=>/^(he|iw)/i.test(x.lang)),u=new SpeechSynthesisUtterance(say.replace(/\/[תה]/g,''));u.lang='he-IL';if(v)u.voice=v;u.rate=.95;let ok=0;u.onstart=()=>ok=1;speechSynthesis.speak(u);setTimeout(()=>{if(!ok)no()},2500)}catch{no()}}
+const CL=[],cid=()=>at<0?'start':steps()[Math.min(at,steps().length-1)].id,AU=new Audio();AU.preload='none';
+let sb=null;const lbl=(b,t)=>{if(b&&b.isConnected)b.lastChild.textContent=t},hush=()=>{AU.pause();lbl(sb,'הקראה');sb=null};
+AU.onended=hush;AU.onerror=()=>{if(sb){lbl(sb,'ההקראה לא נטענה');sb=null}};
+function speak(b){if(sb){hush();return}sb=b;AU.src='audio/'+cid()+'.mp3';lbl(b,'עצירה');AU.play().catch(()=>{if(sb===b){lbl(b,'ההקראה לא נטענה');sb=null}})}
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if('say'in d)return speak(b);hush();
  if(d.fav){const n=!fav.includes(d.fav);fav=n?[...fav,d.fav]:fav.filter(x=>x!==d.fav);$('fn').textContent=fav.length?' '+fav.length:'';if(tab==='fav')favs();else document.querySelectorAll('[data-fav]').forEach(x=>{if(x.dataset.fav===d.fav){x.setAttribute('aria-pressed',n);x.lastChild.textContent=n?'נשמר':'שמירה'}})}
  if('send'in d)send();if('help'in d)$('hlp').showModal();if(d.tab){tab=d.tab;draw(1)}if(d.z){z=+d.z;draw()}
